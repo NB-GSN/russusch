@@ -1,0 +1,75 @@
+# Диалог 3, Урок 1: Lektionswörter S. 178-181 (bis стр. 19; Fortsetzung ab S. 182 fehlt noch)
+# Abschnitt | Seite | Russisch | Angaben | Deutsch
+1|9|вход||Eintritt; Eingang
+1|9|по|+ Dat.|hier: mit
+1|9|во́зраст||Alter
+1|9|пое́сть|v.; что? + Akk.; uv. есть|essen
+1|9|заня́ться|v.; я займу́сь, ты займёшься, они займу́тся; чем? + Instr.; uv. занима́ться|sich beschäftigen
+1|9|взро́слые|Pl.; Gen./Akk. взро́слых|Erwachsene
+1|9|де́ти|Pl.; Gen./Akk. дете́й; Sg. ребёнок|Kinder
+1А|10|зда́ние|Gen. Pl. зда́ний|Gebäude
+1А|10|регио́н||Region
+1А|10|на́бережная|f.|Uferpromenade
+1А|10|гостеприи́мный|-ая, -ое; -ые|gastfreundlich
+1А|10|уника́льный|-ая, -ое; -ые|einzigartig, einmalig
+1А|10|культу́ра||Kultur
+1А|10|прие́хать/приезжа́ть|куда? в/на + Akk.; к кому? + Dat.|ankommen (mit einem Verkehrsmittel)
+1А|10|располо́жен|-а, -о; -ы|gelegen
+1А|10|на|+ Präp.|hier: an
+1А|10|населе́ние||Bevölkerung
+1А|10|стари́нный|-ая, -ое; -ые|alt, altertümlich, antik
+1А|10|и||hier: auch
+1А|10|многоэта́жный|-ая, -ое; -ые|mehrstöckig
+1А|10|знамени́тый|-ая, -ое; -ые|berühmt, prominent
+1А|10|я́рмарка|Gen. Pl. я́рмарок|Jahrmarkt, Messe
+1А|10|заво́д||Werk, Betrieb
+1А|11|найти́/находи́ть|v.: я найду́, ты найдёшь, они найду́т; Prät. нашёл, нашла́, нашли́; uv.: я нахожу́, ты нахо́дишь, они нахо́дят; кого? что? + Akk.|finden
+1А|11|дава́ть|uv.; я даю́, ты даёшь, они даю́т; что? + Akk.; v. дать|geben
+1А|12|авиацио́нный|-ая, -ое; -ые|Flug-, Flugzeug-, Luft-
+1А|12|фа́брика||Fabrik
+1А|12|конди́тер||Konditor/in
+1А|12|инжене́р||Ingenieur/in
+1А|12|фи́рма||Firma
+1А|12|дя́дя|m.; Gen./Akk. Pl. дя́дей|Onkel
+1А|12|предприя́тие|Gen. Pl. предприя́тий|Betrieb, Unternehmen
+1Б|14|всеми́рно||Welt-, weltweit, international
+1Б|14|го́лос|Pl. голоса́|Stimme
+1Б|14|учи́лище|n.; Gen. und Pl. учи́лища|Berufsfachschule
+1Б|14|бо́лее|+ Adj. o. Adv.|mehr (zur Bildung des Komparativs)
+1Б|14|привлека́тельный|-ая, -ое; -ые|anziehend, attraktiv
+1Б|14|де́тство||Kindheit
+1Б|14|пе́ние||Gesang, Singen
+1Б|14|ва́жный|-ая, -ое; -ые|wichtig
+1Б|14|собы́тие|Gen. Pl. собы́тий|Ereignis
+1Б|14|пожени́ться/жени́ться|на ком? + Präp.|heiraten (aus Sicht des Mannes)
+1Б|14|честь|f.|Ehre
+1Б|14|в честь|кого? чего? + Gen.|zu Ehren
+1Б|14|оте́ль|m.|Hotel
+1Б|14|влия́ние||Einfluss
+1Б|14|оказа́ть/ока́зывать|v.: я окажу́, ты ока́жешь, они ока́жут; на кого/что? + Akk.|hier: ausüben
+1Б|14|мирово́й|-а́я, -о́е; -ы́е|Welt-
+1Б|15|ме́нее|+ Adj. o. Adv.|weniger (zur Bildung des Komparativs)
+1Б|15|населённый|-ая, -ое; -ые|bevölkert
+1Б|16|традицио́нный|-ая, -ое; -ые|traditionell
+1Б|16|популя́рный|-ая, -ое; -ые|populär, beliebt
+1Б|16|ко́нкурс||Wettbewerb, Preisausschreiben
+1Б|16|соревнова́ние|Gen. Pl. соревнова́ний; по + Dat.|Wettkampf, Wettspiel
+1В|18|распрода́жа|чего? + Gen.|Ausverkauf, Schlussverkauf
+1В|18|намно́го|+ Komparativ|bedeutend, viel (zur Bildung des Komparativs)
+1В|18|чем||hier: als
+1В|18|торго́вый центр||Einkaufszentrum
+1В|18|поку́пка|Gen. Pl. поку́пок|Einkauf
+1В|18|де́лать поку́пки||Einkäufe machen, einkaufen
+1В|18|цена́|Pl. це́ны|Preis
+1В|18|зато́||dafür
+1В|18|вы́бор||Auswahl, Wahl
+1В|18|разгова́ривать|uv.; о ком/чём? + Präp.|sich unterhalten
+1В|18|стресс||Stress
+1В|18|маши́на|ugs.|Auto
+1В|18|с одно́й стороны́||einerseits
+1В|18|с друго́й стороны́||andererseits
+1В|18|согла́сен|-сна, -сно; -сны; с кем/чем? + Instr. o. + Inf.|einverstanden
+1В|18|всё равно́||ganz egal, sowieso, trotzdem
+1В|18|когда́||wenn; als
+1В|19|вы́расти/выраста́ть|Prät. вы́рос, вы́росла; вы́росли|hier: erwachsen werden
+1В|19|ста́рший|-ая, -ее; -ие|der (die, das) ältere

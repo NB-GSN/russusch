@@ -1,0 +1,31 @@
+# Gruppe | Russisch | Angaben | Deutsch
+1|дере́вня|f.; в дере́вне|Dorf
+1|го́род|Pl. города́|Stadt
+1|центр||Zentrum
+1|спа́льный райо́н||Wohnviertel am Stadtrand
+1|ча́стный дом|Pl. дома́|Einfamilienhaus, eigenes Haus
+1|кварти́ра||Wohnung
+1|сад|в саду́|Garten
+1|огоро́д||Gemüsegarten
+1|приро́да||Natur
+1|во́здух||Luft
+1|лес|Pl. леса́; в лесу́|Wald
+1|река́|Pl. ре́ки|Fluss
+1|сосе́д|Pl. сосе́ди; Gen. Pl. сосе́дей|Nachbar
+1|лю́ди|Pl.; Sg. челове́к|Leute, Menschen
+1|жизнь|f.|Leben
+1|ме́сто|Pl. места́|Ort, Platz
+1|рабо́та||Arbeit
+1|магази́н||Geschäft, Laden
+1|больни́ца||Krankenhaus
+1|тра́нспорт||Verkehr, Verkehrsmittel
+1|у́лица||Straße
+1|помога́ть|uv.; кому́? + Dat.|helfen
+1|спеши́ть|uv.; я спешу́, ты спеши́шь, они́ спеша́т|sich beeilen, es eilig haben
+1|испы́тывать стресс|uv.|Stress haben
+1|городско́й|-а́я, -о́е; -и́е|städtisch, Stadt-
+1|дереве́нский|-ая, -ое; -ие|ländlich, Dorf-
+1|по-ра́зному||unterschiedlich, auf verschiedene Weise
+1|друг дру́га||einander, sich gegenseitig
+1|плюс|Pl. плю́сы|Vorteil, Plus
+1|ми́нус|Pl. ми́нусы|Nachteil, Minus
