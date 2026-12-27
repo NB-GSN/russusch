@@ -1,1 +1,2 @@
-Bilder als webp hier ablegen, Namen siehe README.
+Hier liegen die gemalten Bilder (WebP). Der Dateiname ist der Schlüssel im Spiel, z. B. dorf.webp oder p-kot.webp.
+Nach einer Änderung neu bauen: node src/build.js

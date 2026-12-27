@@ -223,7 +223,7 @@ ol.steps{padding-left:1.3em} ol.steps li{margin:6px 0}
 .combo{font-size:1rem;color:#fff;min-height:1.2em;animation:blink 1s infinite}
 @keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 .bossbar{display:flex;align-items:center;gap:12px;background:rgba(20,48,52,.8);border-radius:14px;padding:8px 14px;margin:4px 0 8px;flex-wrap:wrap}
-.bossbar>div{flex:1;min-width:160px}
+.bossbar>div:not(.portrait){flex:1;min-width:160px}
 .bossbar .hp{height:14px;border-radius:7px;background:rgba(0,0,0,.5);overflow:hidden;margin-top:4px}
 .bossbar .hp i{display:block;height:100%;background:linear-gradient(90deg,#e05252,#f39c4a);transition:width .5s}
 
@@ -451,9 +451,12 @@ h1,h2,h3,.tb-t{letter-spacing:.01em}
 .eaglebar .eb-t b{font-size:1.05rem}.eaglebar .eb-t small{font-size:.85rem}
 .eaglebar .eagles i{width:34px;height:34px}
 /* Titelbild */
+/* gemalte Szenen füllen den ganzen Bildschirm */
+.screen.talk>.scenebg.full,.screen.onboard>.scenebg.full,.screen.result>.scenebg.full{top:0;height:100%;-webkit-mask-image:none;mask-image:none}
+.screen.talk>.scenebg.full::after,.screen.onboard>.scenebg.full::after,.screen.result>.scenebg.full::after{background:linear-gradient(rgba(15,26,48,.25),rgba(15,26,48,.6))}
 .screen.start.titelimg{justify-content:flex-end;padding-bottom:6vh}
 .screen.start.titelimg>.scenebg{top:0;height:100%;-webkit-mask-image:none;mask-image:none}
-.screen.start.titelimg>.scenebg img{object-position:50% 20%}
+@media (orientation:portrait){.screen.start.titelimg>.scenebg img{object-position:15% 20%!important}}
 .screen.start.titelimg>.scenebg::after{background:linear-gradient(rgba(15,26,48,0) 35%,rgba(15,26,48,.7) 62%,rgba(15,26,48,.95) 100%)}
 .screen.start.titelimg .title-card>svg:first-child,.screen.start.titelimg .title-card>.emblem{display:none}
 .rectag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:9px;background:#c9a24a;color:#2a1a08;font-size:.7rem;font-weight:700;vertical-align:middle}

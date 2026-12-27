@@ -223,8 +223,11 @@ const SCENES = {
   titel:g => `<defs>${grad(g, [[0,"#152544"],[.38,"#6a5a86"],[.62,"#f0a468"],[1,"#ffe0a4"]])}</defs><rect width="800" height="500" fill="url(#${g})"/>` + stars(60, 41, 150) + `<circle cx="400" cy="286" r="54" fill="#fff0c0"/><circle cx="400" cy="286" r="120" fill="#ffe0a0" opacity=".25"/>` + ridge(300, 120, "#8a6a86", 31, 90) + ridge(330, 80, "#5a4a70", 14, 70) + `<g transform="translate(610 306) scale(.34)" opacity=".95"><path d="M-46 60L-34-190H34L46 60Z" fill="#241c34"/><path d="M-50-190l-10-40 24 18 10-46 26 40 26-40 10 46 24-18-10 40Z" fill="#241c34"/><circle cy="-150" r="12" fill="#58f0b4"/></g>` + `<g transform="translate(20 122) scale(.52)">${kuppel(300, 330, 40, "#d9a43a", "#cdbfd0")}${kuppel(220, 370, 28, "#5a86b0", "#cdbfd0")}${kuppel(380, 370, 28, "#5a86b0", "#cdbfd0")}</g>` + hill(366, 18, "#33405a", 1.1, 1.4) + firs(22, 390, 70, "#22304a", 19) + `<path d="M380 500Q340 440 410 410T400 366" fill="none" stroke="#e6c48a" stroke-width="16" opacity=".55" stroke-linecap="round"/>` + hill(430, 14, "#16203a", 1.5, .4) + firs(7, 520, 200, "#0e1529", 27, 20),
   sieg:g => { pr.seed(77); return SCENES.dorf(g) + `<g>${[..."АБВГДЖЗИКЛМНОПРСТУФХЦЧШЩЭЮЯабвежик"].map((ch, i) => { const x = (i % 9) * 88 + 20 + pr.r() * 50, y = Math.floor(i / 9) * 56 + 36 + pr.r() * 30, a = pr.r() * 50 - 25; return `<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" font-size="${(16 + pr.r() * 18).toFixed(0)}" font-weight="700" font-family="PT Serif,serif" fill="${["#c0543a","#2f6f8a","#c98a1e","#5f8f3a"][i % 4]}" opacity=".75" transform="rotate(${a.toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})">${ch}</text>`; }).join("")}</g>`; },
 };
+// Bildausschnitt im Hochformat: waagerechte Lage des Hauptmotivs in Prozent
+const FOCUS = {dorf:20, stadt:52, bibliothek:88, turm:66};
+const fullBg = id => IMG(id) ? " full" : "";
 function sceneSVG(id){
-  const src = IMG(id); if(src) return `<img class="scenesvg sceneimg" src="${src}" alt="">`;
+  const src = IMG(id); if(src) return `<img class="scenesvg sceneimg" src="${src}" alt="" style="object-position:${FOCUS[id] || 50}% 50%">`;
   return `<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" class="scenesvg" aria-hidden="true">${(SCENES[id] || SCENES.camp)("sk" + (++scn))}</svg>`;
 }
 

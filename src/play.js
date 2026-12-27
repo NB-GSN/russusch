@@ -120,7 +120,7 @@ function resultCard(s, {title, text, stars, buttons, glory}){
 /* ---------- Dialog mit Figuren ---------- */
 function dialog(lines, onDone, sceneId){
   const s = screen("talk", {keepAmb:true});
-  if(sceneId) s.append(el("div", "scenebg", sceneSVG(sceneId)));
+  if(sceneId) s.append(el("div", "scenebg" + fullBg(sceneId), sceneSVG(sceneId)));
   const stage = el("div", "talkstage"); s.append(stage);
   let i = 0;
   const show = () => {
@@ -261,7 +261,7 @@ function stationWon(st, res){
   if(profi) r.gold = true;
   const glory = (first ? 60 : 20) * (profi ? 2 : 1); addGloria(glory); save();
   const s = screen("result");
-  s.append(el("div", "scenebg dim", sceneSVG(st.id)));
+  s.append(el("div", "scenebg dim" + fullBg(st.id), sceneSVG(st.id)));
   const nx = STATIONS[stationIndex(st.id) + 1];
   resultCard(s, {title:`${CAST[st.foe].name} gibt das Siegel her!`, stars, glory,
     text:`<p>Station ${st.n} geschafft: <b>${st.title}</b>.</p>${first ? `<div class="eaglewin">${sealSVG(stationIndex(st.id))}<span><b>Siegel erobert!</b> (${seals()} / 6)${gearOf(seals()) !== gearOf(seals() - 1) ? `<br>Neue Ausrüstung: <b>${gearOf().name}</b>` : ""}</span>${gearOf(seals()) !== gearOf(seals() - 1) ? portrait("player", "sm") : ""}</div>` : ""}${profi ? `<p><span class="goldtag">goldenes Siegel</span> als Meisterin!</p>` : ""}<p class="small">Dein Code: <b class="code">${st.code}</b> (damit kannst du die nächste Station auch auf einem anderen Gerät freischalten)</p>
@@ -448,7 +448,7 @@ function bossMenu(){
 function bossPhase(i){
   const p = BOSS.phases[i], profi = S.mode === "profi";
   const won = () => { if((S.boss.phase || 0) <= i) S.boss.phase = i + 1; save(); addGloria(40);
-    if(i < 2){ const s = screen("result"); s.append(el("div", "scenebg dim", sceneSVG("turm"))); resultCard(s, {title:`${p.name} weicht zurück!`, stars:3, glory:40, text:`<p>Runde ${i + 1} von 3 gewonnen.</p>`, buttons:[[`Runde ${i + 2}: ${BOSS.phases[i + 1].name} ▸`, "gold", () => bossPhase(i + 1)], ["Pause", "ghost", bossMenu]]}); }
+    if(i < 2){ const s = screen("result"); s.append(el("div", "scenebg dim" + fullBg("turm"), sceneSVG("turm"))); resultCard(s, {title:`${p.name} weicht zurück!`, stars:3, glory:40, text:`<p>Runde ${i + 1} von 3 gewonnen.</p>`, buttons:[[`Runde ${i + 2}: ${BOSS.phases[i + 1].name} ▸`, "gold", () => bossPhase(i + 1)], ["Pause", "ghost", bossMenu]]}); }
     else { S.boss.won = true; S.boss.date = today(); save(); addGloria(150); dialog(BOSS.outro, certificate, "turm"); } };
   if(p.kind === "forms") return duel({title:`Runde 1: ${p.name}`, foe:p.foe, scene:"turm", amb:"turm", hp:120, profi, back:bossMenu, sub:p.sub, gen:mixGen(["gen","komp","imp","kw"], LESSONS, .15), onWin:won});
   if(p.kind === "analysis") return duel({title:`Runde 2: ${p.name}`, foe:p.foe, scene:"turm", amb:"turm", hp:120, profi, back:bossMenu, sub:p.sub, gen:mixGen(["vergl","dekl3","bm","lesen"], null, 0), onWin:won});
@@ -470,7 +470,7 @@ function bossPhase(i){
 }
 function certificate(){
   const s = screen("certscreen");
-  if(sceneSVG("sieg")) s.append(el("div", "scenebg", sceneSVG("sieg")));
+  if(sceneSVG("sieg")) s.append(el("div", "scenebg" + fullBg("sieg"), sceneSVG("sieg")));
   const stars = STATIONS.reduce((a, st) => a + ((S.st[st.id] || {}).stars || 0), 0), golds = STATIONS.filter(st => (S.st[st.id] || {}).gold).length;
   s.append(el("div", "card cert pop", `${emblemSVG()}<div class="cert-h">ХРАНИТЕЛИ СЛОВ</div><h1>Urkunde</h1>
     <p>Hiermit wird bezeugt, dass</p><p class="cert-name">${esc(pname())}</p><p>den Weg vom stillen Dorf bis zum Schwarzen Turm gegangen ist,<br>sechs Siegel gesammelt und Koschtschei wirklich verstanden hat.</p>

@@ -71,7 +71,7 @@ function openHelper(topic){
 function startScreen(){
   const s = screen("start");
   if(IMG("titel")) s.classList.add("titelimg");
-  s.append(el("div", "scenebg", sceneSVG("titel")));
+  s.append(el("div", "scenebg" + fullBg("titel"), sceneSVG("titel")));
   const c = el("div", "title-card");
   c.innerHTML = `${emblemSVG()}<h1>Хранители слов</h1><p class="subt">Die Hüter der Wörter</p><p class="tagline">Ein russisches Lernabenteuer</p>`;
   const r = el("div", "col");
@@ -90,7 +90,7 @@ function startScreen(){
 }
 function onboarding(){
   const s = screen("onboard");
-  s.append(el("div", "scenebg dim", sceneSVG("camp")));
+  s.append(el("div", "scenebg dim" + fullBg("camp"), sceneSVG("camp")));
   const c = el("div", "card onb");
   c.innerHTML = `<div class="row tiro-line">${portrait("kot", "md")}<div><h2>${showStress("Приве́т!")} Ich bin der gelehrte Kater.</h2><p>In den alten Märchen gehe ich an einer goldenen Kette um die Eiche herum und erzähle Geschichten. Ab heute bin ich dein <b>Coach</b> für Russisch.</p></div></div>
     <label class="lbl">Wie heißt du?</label><input class="nameinp" maxlength="20" placeholder="Dein Vorname">
