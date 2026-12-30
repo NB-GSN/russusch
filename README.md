@@ -47,3 +47,7 @@ node tools/autotest.js lehrling   # spielt automatisch durch (braucht Playwright
 Bilder kommen als `img/<name>.webp` dazu und werden beim Bauen eingebettet. Fehlt ein Bild, zeigt das Spiel eine gezeichnete Szene.
 
 Schriften: PT Serif und Ruslan Display (SIL Open Font License).
+
+## Veröffentlichung
+
+GitHub Pages liefert den Branch `claude/project-thread-16p8sw`, Ordner `/ (root)`, aus. Jeder Push auf diesen Branch aktualisiert das Spiel nach kurzer Zeit. Das Poster `qr-poster.png` enthält den QR-Code zur Spieladresse.
